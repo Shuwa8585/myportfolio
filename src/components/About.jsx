@@ -32,9 +32,8 @@ const About = () => {
             <div className="relative aspect-square max-w-md mx-auto lg:mx-0">
               <div className="absolute inset-0 bg-gradient-to-tr from-primary to-accent rounded-3xl transform rotate-6 opacity-50 blur-lg" />
               <div className="absolute inset-0 glass-card rounded-3xl overflow-hidden flex items-center justify-center p-2 border border-white/10">
-                {/* Placeholder for real image */}
                 <img 
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" 
+                  src="./pic.jpeg" 
                   alt="Shua Esther" 
                   className="w-full h-full object-cover rounded-2xl filter grayscale hover:grayscale-0 transition-all duration-500"
                 />
